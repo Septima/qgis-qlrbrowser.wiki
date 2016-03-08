@@ -1,5 +1,3 @@
-
-## Installation
 * QlR-browseren er godkendt som eksperimentelt plugin af QGIS.org og kan derfor hentes i "Manage and Install plugins" i pluginsmenuen.<br>
 ![plugin](https://cloud.githubusercontent.com/assets/7534153/13598097/56f5521e-e51c-11e5-8f9b-59581d908cdc.png)<br><br>
 * Da pluginnet er eksperimentelt skal der åbnes op for disse under settings.<br>
@@ -12,3 +10,5 @@
 ![sti](https://cloud.githubusercontent.com/assets/7534153/13598099/571599f2-e51c-11e5-8975-2907f94d1cdc.png)<br><br>
 * Nu skal mappen fyldes op med qlr-filer, som kan åbnes i browseren. Tilføj et lag fra .shp eller fra PostGIS til QGIS og tilpas f.eks. stilarten. Højreklik på laget i lagkontrollen og gem qlr-filen i angivet ovenfor mappen. (Vis laget er ikke-syligt, når laget gemmes vil det også være tilfældet når det senere aktiveres i Qlr Browseren.)<br>
 ![def_file](https://cloud.githubusercontent.com/assets/7534153/13598102/57169ce4-e51c-11e5-89a7-793180471684.png)<br><br>
+* Det er muligt at bruge mapper og undermapper til at strukturere qlr-filerne, hvilket vil fremgå i Qlr Browseren. Navngivningen af mapper og qlr-filer bliver gengivet i browseren.<br>
+![qlr-browser](https://camo.githubusercontent.com/9706ddfb8890f2925aaadcc14c134aa4d04484b0/68747470733a2f2f7261772e6769746875622e636f6d2f53657074696d612f716769732d716c7262726f777365722f6d61737465722f73637265656e5f64756d702e706e67)
