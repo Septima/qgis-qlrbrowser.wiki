@@ -6,7 +6,7 @@
 ![eksperimentel](https://cloud.githubusercontent.com/assets/7534153/13598101/5715e826-e51c-11e5-86aa-e7855fd717fe.PNG)<br><br>
 * Klik på fanen "All" og søg efter qlr, marker pluginnet "Qlr Browser" og tryk installer.<br>
 ![install](https://cloud.githubusercontent.com/assets/7534153/13598100/5715e420-e51c-11e5-8054-e8a23f752c8d.PNG)<br><br>
-* Mappen som indeholder QLR-filerne skal angives under Plugins > Qlr Browser > Settings.<br>
+* Mappen som skal indeholde QLR-filerne skal angives under Plugins > Qlr Browser > Settings.<br>
 ![setting](https://cloud.githubusercontent.com/assets/7534153/13598098/570a790a-e51c-11e5-9bc0-5027c8de3af0.png)<br><br>
 * Tryk på Browse og find frem til mappen hvor du ønsker at lægge qlr-filerne.
 ![sti](https://cloud.githubusercontent.com/assets/7534153/13598099/571599f2-e51c-11e5-8975-2907f94d1cdc.png)<br><br>
