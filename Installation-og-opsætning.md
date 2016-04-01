@@ -1,6 +1,6 @@
 * QlR-browseren er godkendt som eksperimentelt plugin af QGIS.org og kan derfor hentes i "Manage and Install plugins" i pluginsmenuen.<br>
 ![plugin](https://cloud.githubusercontent.com/assets/7534153/13598097/56f5521e-e51c-11e5-8f9b-59581d908cdc.png)<br><br>
-* Da pluginnet er eksperimentelt skal der åbnes op for disse under settings.<br>
+* Da pluginet er eksperimentelt skal der åbnes op for disse under settings.<br>
 ![eksperimentel](https://cloud.githubusercontent.com/assets/7534153/13598101/5715e826-e51c-11e5-86aa-e7855fd717fe.PNG)<br><br>
 * Klik på fanen "All" og søg efter qlr, marker pluginet "Qlr Browser" og tryk installer.<br>
 ![install](https://cloud.githubusercontent.com/assets/7534153/13598100/5715e420-e51c-11e5-8054-e8a23f752c8d.PNG)<br><br>
