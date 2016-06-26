@@ -1,4 +1,4 @@
-* QlR-browseren er godkendt som eksperimentelt plugin af QGIS.org og kan derfor hentes i "Manage and Install plugins" i plugins-menuen.<br>
+* Qlr-browseren er godkendt som eksperimentelt plugin af QGIS.org og kan derfor hentes i "Manage and Install plugins" i plugins-menuen.<br>
 ![plugin](https://cloud.githubusercontent.com/assets/7534153/13598097/56f5521e-e51c-11e5-8f9b-59581d908cdc.png)<br><br>
 * Da pluginet er eksperimentelt skal der åbnes op for disse under settings.<br>
 ![eksperimentel](https://cloud.githubusercontent.com/assets/7534153/13598101/5715e826-e51c-11e5-86aa-e7855fd717fe.PNG)<br><br>
