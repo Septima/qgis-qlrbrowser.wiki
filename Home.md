@@ -5,4 +5,4 @@ I denne vejledning kan du læse om:
 
 
 ## In English
-Read Kurt Menkes about setting up and using the qlr-browser
+Read Kurt Menkes [blogpost](https://septima.dk/nyheder/The-QLR-Browser-Plugin) about setting up and using the qlr-browser
