@@ -8,7 +8,6 @@
 | Man kan justere på rækkefølgen af lagene i stifinderen og det ændres automatisk i Qlr-Browseren |  |  |
 | Pluginet kan afinstalleres, og fjernes fra QGIS  |  |  |
 | Man kan fjerne hakket ud fra Qlr-Browseren både i Plugin Manager, og Paneler (Vis --> Paneler) og den fjernes fra QGIS (den er stadig installeret men vises ikke) |  |  |
-| **Den husker** hvis du har fjernet et hak ved et lag i lagpanelet og derefter fjerner den med browseren, så vil den når du åbner laget op igen, ikke vise laget i kortet (laget vil være i lagpanelet, men uden at der er sat hak) |  |  |
 | Der kan oprettes grupper/mapper, hvori du kan gemme dine lag  |  |  |
-| **Den husker** dine lag i Qlr-Browser, således at når man lukker projektet ned og åbner det igen vil de samme lag blive vist |  |  |
+| Den husker, hvis du har åbne lag i lagpanelet, således at når man lukker projektet ned og åbner det igen, vil de samme lag blive vist |  |  |
 | Man kommer hen til de rigtige hjemmesider i dens beskrivelse i Plugin Manager |  |  |
